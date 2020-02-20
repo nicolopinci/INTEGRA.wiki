@@ -1,1 +1,0 @@
-This section contains all the information related to soccer analysis and visualization.
