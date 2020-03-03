@@ -31,3 +31,14 @@ for(let i=0; i<averageEccentricity.length; ++i) {
 let outData = [];
 outData.push(frame); 
 ```
+
+## Box plot for the eccentricity
+
+The code used to draw a box plot for the eccentricity of the players is:
+
+```javascript
+let outData = [];
+outData.push(calculateGlobalEccAll(inData));
+```
+
+Then, to plot the box plot the user has to choose "Box plot" in the custom graphs modal window.
