@@ -21,6 +21,7 @@ outData.push(calculateGlobalEccAll(inData));
 ```
 
 ## Plot a bidimensional scatter graph representing the average eccentricity
+It is possible to use the following code:
 
 ``` 
 let frame = [];
@@ -31,6 +32,7 @@ for(let i=0; i<averageEccentricity.length; ++i) {
 let outData = [];
 outData.push(frame); 
 ```
+Then, to plot the scatter graph, choose "Plot 2D scatter" in the custom graphs modal window.
 
 ## Box plot for the eccentricity
 
