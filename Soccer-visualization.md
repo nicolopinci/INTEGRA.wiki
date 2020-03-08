@@ -19,6 +19,7 @@ represents two points, one with coordinates (x, y, z) = (1, 2, 3) and the other 
 let outData = [];
 outData.push(calculateGlobalEccAll(inData));
 ```
+![](https://raw.githubusercontent.com/nicolopinci/INTEGRA/master/images/EccentrivityBoxPlot/bot3_eccentricity_unsorted.png)
 
 ## Plot a bidimensional scatter graph representing the average eccentricity
 It is possible to use the following code:
@@ -44,3 +45,5 @@ outData.push(calculateGlobalEccAll(inData));
 ```
 
 Then, to plot the box plot the user has to choose "Box plot" in the custom graphs modal window.
+
+![](https://raw.githubusercontent.com/nicolopinci/INTEGRA/master/images/boxPlot.png)
